@@ -1,0 +1,108 @@
+{
+  "sit_to_waterway_point_mall": {
+    "route_id": "sit_to_waterway_point_mall",
+    "from": ["SIT Campus", "Punggol Coast Mall"],
+    "to": "Waterway Point Mall",
+    "keywords": [
+      "sit",
+      "sip",
+      "punggol coast",
+      "waterway",
+      "waterway point",
+      "mall"
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "text": "Step 1: Walk straight from SIT Campus towards Punggol Coast Mall.",
+        "text_en": "Step 1: Walk straight from SIT Campus towards Punggol Coast Mall.",
+        "text_zh": "第 1 步：从 SIT 校园直走，前往榜鹅海岸购物中心。",
+        "image": "step images/step01.png"
+      },
+      {
+        "step": 2,
+        "text": "Step 2: Enter Punggol Coast Mall and head to the mall lobby.",
+        "text_en": "Step 2: Enter Punggol Coast Mall and head to the mall lobby.",
+        "text_zh": "第 2 步：进入榜鹅海岸购物中心，前往商场大厅。",
+        "image": "step images/step02.png"
+      },
+      {
+        "step": 3,
+        "text": "Step 3: At the lobby, take the lift down to Punggol Coast MRT Station.",
+        "text_en": "Step 3: At the lobby, take the lift down to Punggol Coast MRT Station.",
+        "text_zh": "第 3 步：在大厅乘坐电梯下行至榜鹅海岸地铁站。",
+        "image": "step images/step03.png"
+      },
+      {
+        "step": 4,
+        "text": "Step 4: Exit the lift at Punggol Coast MRT Station.",
+        "text_en": "Step 4: Exit the lift at Punggol Coast MRT Station.",
+        "text_zh": "第 4 步：在榜鹅海岸地铁站电梯出口离开电梯。",
+        "image": "step images/step04.png"
+      },
+      {
+        "step": 5,
+        "text": "Step 5: Walk forward to enter the MRT station.",
+        "text_en": "Step 5: Walk forward to enter the MRT station.",
+        "text_zh": "第 5 步：向前行走，进入地铁站。",
+        "image": "step images/step05.png"
+      },
+      {
+        "step": 6,
+        "text": "Step 6: Once inside the station, turn right and go to the lift down to the gantry level.",
+        "text_en": "Step 6: Once inside the station, turn right and go to the lift down to the gantry level.",
+        "text_zh": "第 6 步：进入地铁站后右转，前往下行至闸门层的电梯。",
+        "image": "step images/step06.JPG"
+      },
+      {
+        "step": 7,
+        "text": "Step 7 (Optional): If you need help, ticketing services are on your right when you exit the lift.",
+        "text_en": "Step 7 (Optional): If you need help, ticketing services are on your right when you exit the lift.",
+        "text_zh": "第 7 步: 如需协助，离开电梯后右侧是售票与服务柜台。",
+        "image": "step images/step07.JPG"
+      },
+      {
+        "step": 8,
+        "text": "Step 8: After exiting the lift, walk straight ahead to reach the gantries.",
+        "text_en": "Step 8: After exiting the lift, walk straight ahead to reach the gantries.",
+        "text_zh": "第 8 步：离开电梯后直走，前往闸门。",
+        "image": "step images/step08.png"
+      },
+      {
+        "step": 9,
+        "text": "Step 9: Pass through the MRT gantries.",
+        "text_en": "Step 9: Pass through the MRT gantries.",
+        "text_zh": "第 9 步：通过地铁闸门。",
+        "image": "step images/step09.JPG"
+      },
+      {
+        "step": 10,
+        "text": "Step 10: Inside the station, go to the middle of the station and take the middle left side of the lift to the train platform.",
+        "text_en": "Step 10: Inside the station, go to the middle of the station and take the middle left side of the lift to the train platform.",
+        "text_zh": "第 10 步：在站内前往中央位置，乘坐偏左侧的电梯前往列车月台。",
+        "image": "step images/step10.JPG"
+      },
+      {
+        "step": 11,
+        "text": "Step 11: Exit the lift to reach the train platform.",
+        "text_en": "Step 11: Exit the lift to reach the train platform.",
+        "text_zh": "第 11 步：离开电梯，即可到达列车月台。",
+        "image": "step images/step11.JPG"
+      },
+      {
+        "step": 12,
+        "text": "Step 12: When the train arrives at Punggol Interchange, take the lift closer to the Waterway Point exit to go up to the gantry level.",
+        "text_en": "Step 12: When the train arrives at Punggol Interchange, take the lift closer to the Waterway Point exit to go up to the gantry level.",
+        "text_zh": "第 12 步：抵达榜鹅转换站后，乘坐靠近 Waterway Point 出口的电梯上行至闸门层。",
+        "image": "step images/step12.JPG"
+      },
+      {
+        "step": 13,
+        "text": "Step 13: Exit the gantries and walk straight into Waterway Point Mall.",
+        "text_en": "Step 13: Exit the gantries and walk straight into Waterway Point Mall.",
+        "text_zh": "第 13 步：离开闸门后直走，即可进入 Waterway Point 购物中心。",
+        "image": "step images/step13.JPG"
+      }
+    ]
+  }
+}

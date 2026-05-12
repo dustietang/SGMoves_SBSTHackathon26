@@ -1,0 +1,15 @@
+Config.py
+
+# Runtime junk
+temp_audio/
+temp_tts/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.DS_Store
